@@ -1,6 +1,7 @@
+'use client';
 
 import React from 'react';
-import { useAuth } from '../hooks/useAuth';
+import { useAuth } from '../context/AuthContext';
 import Icon from './Icon';
 
 interface HeaderProps {
